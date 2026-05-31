@@ -1,0 +1,782 @@
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+May 20, 2026 - 21:53:38
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+May 20, 2026 - 22:00:17
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+May 20, 2026 - 22:00:23
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+May 20, 2026 - 22:00:44
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+May 20, 2026 - 22:00:49
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+May 20, 2026 - 22:01:29
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+
+You have 18 unapplied migration(s). Your project may not work properly until you apply the migrations for app(s): admin, auth, contenttypes, sessions.
+Run 'python manage.py migrate' to apply them.
+May 20, 2026 - 22:01:33
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:05:05
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:05:09
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:05:34
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:05:39
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:12:02
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:13:24
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:15:40
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:15:57
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:22:35
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:22:48
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:26:45
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:26:55
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:29:08
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:29:12
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:32:31
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:38:56
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:39:00
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:39:10
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:39:27
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+[API] GET /api/auth/me/ 200 34.86ms
+[API] GET /api/auth/me/ 200 6.53ms
+[API] POST /api/auth/login/ 200 1276.06ms
+[API] GET /api/alerts/ 500 17.07ms
+[API] GET /api/admin/analytics/ 500 26.99ms
+[API] GET /api/alerts/ 500 14.29ms
+[API] GET /api/admin/analytics/ 500 15.32ms
+[API] POST /api/alerts/sos/ 500 14.23ms
+[API] POST /api/alerts/sos/ 500 16.93ms
+[API] POST /api/alerts/sos/ 500 14.69ms
+[API] POST /api/alerts/sos/ 500 26.83ms
+[API] POST /api/alerts/sos/ 500 16.53ms
+[API] POST /api/auth/login/ 200 1205.77ms
+[API] GET /api/alerts/ 500 19.27ms
+[API] GET /api/admin/analytics/ 500 31.41ms
+[API] GET /api/alerts/ 500 16.83ms
+[API] GET /api/admin/analytics/ 500 17.55ms
+[API] GET /api/auth/me/ 200 8.05ms
+[API] GET /api/auth/me/ 200 3.56ms
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:49:56
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:50:05
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:56:14
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:56:41
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:57:24
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 22:57:29
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:05:01
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:05:13
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:05:19
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:05:23
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+[API] POST /api/alerts/sos/ 500 284.08ms
+[API] GET /api/auth/me/ 200 56.36ms
+[API] GET /api/auth/me/ 200 11.11ms
+[API] POST /api/auth/login/ 200 3674.93ms
+[API] GET /api/alerts/ 500 46.15ms
+[API] GET /api/admin/analytics/ 500 67.40ms
+[API] GET /api/alerts/ 500 18.82ms
+[API] GET /api/admin/analytics/ 500 24.32ms
+[API] POST /api/alerts/sos/ 500 15.89ms
+[API] POST /api/alerts/sos/ 500 19.67ms
+[API] GET /api/contacts/ 500 48.14ms
+[API] GET /api/contacts/ 500 27.87ms
+[API] POST /api/contacts/ 500 48.58ms
+[API] POST /api/contacts/ 500 40.15ms
+[API] POST /api/contacts/ 500 43.55ms
+[API] POST /api/contacts/ 500 41.20ms
+[API] POST /api/contacts/ 500 40.18ms
+[API] GET /api/auth/me/ 200 9.86ms
+[API] GET /api/auth/me/ 200 10.54ms
+[API] POST /api/auth/login/ 200 3345.61ms
+[API] GET /api/alerts/ 500 20.59ms
+[API] GET /api/admin/analytics/ 500 34.03ms
+[API] GET /api/alerts/ 500 31.43ms
+[API] GET /api/admin/analytics/ 500 31.11ms
+[API] POST /api/alerts/sos/ 500 11.04ms
+[API] GET /api/contacts/ 500 62.43ms
+[API] GET /api/contacts/ 500 32.69ms
+[API] POST /api/contacts/ 500 36.95ms
+[API] POST /api/contacts/ 500 39.46ms
+[API] GET /api/auth/me/ 200 13.28ms
+[API] GET /api/auth/me/ 200 13.18ms
+[API] POST /api/auth/login/ 200 2950.22ms
+[API] GET /api/alerts/ 500 23.55ms
+[API] GET /api/admin/analytics/ 500 44.74ms
+[API] GET /api/alerts/ 500 23.09ms
+[API] GET /api/admin/analytics/ 500 40.90ms
+[API] GET /api/contacts/ 200 16.93ms
+[API] GET /api/contacts/ 200 14.09ms
+[API] POST /api/contacts/ 201 28.38ms
+[API] GET /api/contacts/ 200 21.51ms
+[API] POST /api/alerts/sos/ 500 12.33ms
+[API] POST /api/alerts/sos/ 500 14.26ms
+[API] GET /api/auth/me/ 200 8.76ms
+[API] GET /api/auth/me/ 200 9.42ms
+[API] POST /api/auth/login/ 200 2708.76ms
+[API] GET /api/alerts/ 200 13.85ms
+[API] GET /api/admin/analytics/ 200 26.91ms
+[API] GET /api/alerts/ 200 20.16ms
+[API] GET /api/admin/analytics/ 200 33.93ms
+[API] GET /api/contacts/ 200 15.58ms
+[API] GET /api/contacts/ 200 12.09ms
+[API] GET /api/alerts/ 200 15.78ms
+[API] GET /api/admin/analytics/ 200 35.76ms
+[API] GET /api/alerts/ 200 22.98ms
+[API] GET /api/admin/analytics/ 200 33.93ms
+[API] POST /api/alerts/sos/ 201 7534.11ms
+[API] POST /api/auth/register/ 400 19.66ms
+[API] POST /api/auth/register/ 201 2910.90ms
+[API] POST /api/auth/register/ 400 22.59ms
+[API] POST /api/auth/register/ 201 3001.95ms
+[API] POST /api/auth/login/ 200 3147.84ms
+[API] GET /api/alerts/ 200 9.43ms
+[API] GET /api/admin/analytics/ 200 25.48ms
+[API] GET /api/alerts/ 200 9.16ms
+[API] GET /api/admin/analytics/ 200 16.88ms
+[API] PATCH /api/auth/theme/ 200 22.81ms
+[API] GET /api/contacts/ 200 28.26ms
+[API] GET /api/contacts/ 200 25.49ms
+[API] POST /api/contacts/ 201 21.90ms
+[API] GET /api/contacts/ 200 17.25ms
+[API] POST /api/alerts/sos/ 201 3204.42ms
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:36:06
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:36:15
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:36:24
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:37:10
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:37:29
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:38:24
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:38:34
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:38:48
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:40:44
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:40:54
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:41:37
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:41:55
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+[API] GET /api/auth/me/ 200 111.62ms
+[API] GET /api/auth/me/ 200 12.46ms
+[API] POST /api/auth/login/ 200 3952.79ms
+[API] GET /api/alerts/ 200 13.32ms
+[API] GET /api/admin/analytics/ 200 25.94ms
+[API] GET /api/alerts/ 200 12.81ms
+[API] GET /api/admin/analytics/ 200 18.90ms
+[API] GET /api/contacts/ 200 17.24ms
+[API] GET /api/contacts/ 200 11.36ms
+[API] POST /api/alerts/sos/ 201 1849.40ms
+[API] GET /api/auth/me/ 200 9.88ms
+[API] GET /api/auth/me/ 200 11.86ms
+[API] POST /api/auth/login/ 400 2855.94ms
+[API] POST /api/auth/login/ 200 2733.94ms
+[API] GET /api/admin/analytics/ 200 12.63ms
+[API] GET /api/alerts/ 200 13.74ms
+[API] GET /api/admin/analytics/ 200 34.08ms
+[API] GET /api/alerts/ 200 13.86ms
+[API] POST /api/alerts/sos/ 201 105.70ms
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:46:29
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:46:42
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:51:05
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:51:19
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:51:26
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:51:30
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:51:42
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 20, 2026 - 23:55:30
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:07:29
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:07:34
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:07:42
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:15:26
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:18:37
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:19:12
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:30:56
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:31:23
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 21, 2026 - 00:31:37
+Django version 6.0.5, using settings 'safety_platform.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/6.0/howto/deployment/

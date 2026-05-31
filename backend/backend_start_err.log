@@ -1,0 +1,1956 @@
+2026-05-20 21:52:16,395 INFO django.utils.autoreload Watching for file changes with StatReloader
+Exception in thread django-main-thread:
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\base\base.py", line 279, in ensure_connection
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\base\base.py", line 256, in connect
+    self.connection = self.get_new_connection(conn_params)
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 333, in get_new_connection
+    connection = self.Database.connect(**conn_params)
+  File "D:\website project\backend\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+psycopg2.OperationalError: connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\autoreload.py", line 64, in wrapper
+    fn(*args, **kwargs)
+    ~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\management\commands\runserver.py", line 137, in inner_run
+    self.check_migrations()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\management\base.py", line 591, in check_migrations
+    executor = MigrationExecutor(connections[DEFAULT_DB_ALIAS])
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\migrations\executor.py", line 18, in __init__
+    self.loader = MigrationLoader(self.connection)
+                  ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\migrations\loader.py", line 59, in __init__
+    self.build_graph()
+    ~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\migrations\loader.py", line 288, in build_graph
+    self.applied_migrations = recorder.applied_migrations()
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\migrations\recorder.py", line 89, in applied_migrations
+    if self.has_table():
+       ~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\migrations\recorder.py", line 63, in has_table
+    with self.connection.cursor() as cursor:
+         ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\base\base.py", line 320, in cursor
+    return self._cursor()
+           ~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\base\base.py", line 296, in _cursor
+    self.ensure_connection()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\base\base.py", line 278, in ensure_connection
+    with self.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\base\base.py", line 279, in ensure_connection
+    self.connect()
+    ~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\base\base.py", line 256, in connect
+    self.connection = self.get_new_connection(conn_params)
+                      ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\asyncio.py", line 26, in inner
+    return func(*args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\postgresql\base.py", line 333, in get_new_connection
+    connection = self.Database.connect(**conn_params)
+  File "D:\website project\backend\.venv\Lib\site-packages\psycopg2\__init__.py", line 135, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+django.db.utils.OperationalError: connection to server at "localhost" (::1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused (0x0000274D/10061)
+	Is the server running on that host and accepting TCP/IP connections?
+
+2026-05-20 21:53:06,838 INFO django.utils.autoreload D:\website project\backend\safety_platform\settings.py changed, reloading.
+2026-05-20 21:53:08,170 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 21:53:16,440 INFO django.utils.autoreload D:\website project\backend\safety_platform\settings.py changed, reloading.
+2026-05-20 21:53:17,603 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 21:54:26,031 WARNING django.request Not Found: /
+2026-05-20 21:54:26,032 WARNING django.server "GET / HTTP/1.1" 404 179
+2026-05-20 21:54:39,792 WARNING django.request Method Not Allowed: /api/auth/register/
+2026-05-20 21:54:39,793 WARNING django.server "GET /api/auth/register/ HTTP/1.1" 405 40
+2026-05-20 21:56:43,635 ERROR django.request Internal Server Error: /api/auth/register/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: accounts_user
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\accounts\views.py", line 21, in post
+    serializer.is_valid(raise_exception=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 225, in is_valid
+    self._validated_data = self.run_validation(self.initial_data)
+                           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 456, in run_validation
+    value = self.to_internal_value(data)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 513, in to_internal_value
+    validated_value = field.run_validation(primitive_value)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\fields.py", line 757, in run_validation
+    return super().run_validation(data)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\fields.py", line 539, in run_validation
+    self.run_validators(value)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\fields.py", line 551, in run_validators
+    validator(value, self)
+    ~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\validators.py", line 86, in __call__
+    if qs_exists(queryset):
+       ~~~~~~~~~^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\validators.py", line 23, in qs_exists
+    return queryset.exists()
+           ~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 1337, in exists
+    return self.query.has_results(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 686, in has_results
+    return compiler.has_results()
+           ~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1592, in has_results
+    return bool(self.execute_sql(SINGLE))
+                ~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: accounts_user
+2026-05-20 21:56:43,662 ERROR django.server "POST /api/auth/register/ HTTP/1.1" 500 145
+2026-05-20 22:00:16,123 INFO django.utils.autoreload D:\website project\backend\safety_platform\urls.py changed, reloading.
+2026-05-20 22:00:17,432 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:00:21,488 INFO django.utils.autoreload D:\website project\backend\apps\accounts\views.py changed, reloading.
+2026-05-20 22:00:22,756 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:00:43,690 INFO django.utils.autoreload D:\website project\backend\apps\accounts\views.py changed, reloading.
+2026-05-20 22:00:44,632 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:00:47,547 INFO django.utils.autoreload D:\website project\backend\apps\accounts\views.py changed, reloading.
+2026-05-20 22:00:49,032 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:01:28,327 INFO django.utils.autoreload D:\website project\backend\apps\accounts\views.py changed, reloading.
+2026-05-20 22:01:29,311 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:01:32,107 INFO django.utils.autoreload D:\website project\backend\apps\accounts\views.py changed, reloading.
+2026-05-20 22:01:33,068 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:05:03,817 INFO django.utils.autoreload D:\website project\backend\apps\accounts\serializers.py changed, reloading.
+2026-05-20 22:05:04,891 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:05:07,544 INFO django.utils.autoreload D:\website project\backend\apps\accounts\serializers.py changed, reloading.
+2026-05-20 22:05:09,058 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:05:33,434 INFO django.utils.autoreload D:\website project\backend\apps\accounts\serializers.py changed, reloading.
+2026-05-20 22:05:34,408 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:05:38,411 INFO django.utils.autoreload D:\website project\backend\apps\accounts\serializers.py changed, reloading.
+2026-05-20 22:05:39,373 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:07:23,779 DEBUG apps.accounts.views Signup request data: {'name': 'muhammad ali', 'email': '12officemail24@gmail.com', 'phone': '03087069338'}
+2026-05-20 22:07:23,839 WARNING apps.accounts.views Signup validation failed: Ensure this field has at least 8 characters. | payload={'name': 'muhammad ali', 'email': '12officemail24@gmail.com', 'phone': '03087069338'}
+2026-05-20 22:07:23,842 WARNING django.request Bad Request: /api/auth/register/
+2026-05-20 22:07:23,842 WARNING django.server "POST /api/auth/register/ HTTP/1.1" 400 74
+2026-05-20 22:07:36,366 DEBUG apps.accounts.views Signup request data: {'name': 'muhammad ali', 'email': '12officemail24@gmail.com', 'phone': '03087069338'}
+2026-05-20 22:07:43,127 WARNING apps.accounts.services Email delivery failed for 12officemail24@gmail.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-49033d61568sm5149945e9.15 - gsmtp', 'no-reply@example.com')
+2026-05-20 22:07:43,133 INFO django.server "POST /api/auth/register/ HTTP/1.1" 201 57
+2026-05-20 22:08:23,844 WARNING apps.accounts.services Email delivery failed for 12officemail24@gmail.com: (530, b'5.7.0 Authentication Required. For more information, go to\n5.7.0  https://support.google.com/accounts/troubleshooter/2402620. 5b1f17b1804b1-49033d34fd4sm5730785e9.2 - gsmtp', 'no-reply@example.com')
+2026-05-20 22:08:23,847 INFO django.server "POST /api/auth/resend-otp/ HTTP/1.1" 200 38
+2026-05-20 22:12:01,408 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-20 22:12:02,441 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:13:23,251 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-20 22:13:24,247 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:15:39,268 INFO django.utils.autoreload D:\website project\backend\apps\incidents\serializers.py changed, reloading.
+2026-05-20 22:15:40,337 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:15:56,607 INFO django.utils.autoreload D:\website project\backend\apps\incidents\serializers.py changed, reloading.
+2026-05-20 22:15:57,481 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:22:34,077 INFO django.utils.autoreload D:\website project\backend\safety_platform\settings.py changed, reloading.
+2026-05-20 22:22:35,142 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:22:46,705 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-20 22:22:47,608 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:23:58,512 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:23:58,513 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 17, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:23:58,517 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:23:58,518 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:23:58,525 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:23:58,526 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:24:02,594 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:24:02,595 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 17, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:24:02,597 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:24:02,599 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:24:02,603 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:24:02,604 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:24:07,730 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:24:07,731 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 17, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:24:07,732 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:24:07,733 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:24:07,735 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:24:07,737 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:24:39,868 DEBUG apps.accounts.views Signup request data: {'name': 'muhammad ali', 'email': '12officemail24@gmail.com', 'phone': '03087069338'}
+2026-05-20 22:24:39,923 WARNING apps.accounts.views Signup validation failed: Email already exists | payload={'name': 'muhammad ali', 'email': '12officemail24@gmail.com', 'phone': '03087069338'}
+2026-05-20 22:24:39,924 WARNING django.request Bad Request: /api/auth/register/
+2026-05-20 22:24:39,925 WARNING django.server "POST /api/auth/register/ HTTP/1.1" 400 50
+2026-05-20 22:25:08,710 WARNING django.request Bad Request: /api/auth/login/
+2026-05-20 22:25:08,713 WARNING django.server "POST /api/auth/login/ HTTP/1.1" 400 52
+2026-05-20 22:25:27,023 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:25:27,024 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 17, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:25:27,025 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:25:27,027 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:25:27,028 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:25:27,029 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:25:29,766 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:25:29,766 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 17, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:25:29,767 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:25:29,768 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:25:29,773 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:25:29,774 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:25:30,630 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:25:30,632 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 17, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:25:30,634 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:25:30,637 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:25:30,638 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:25:30,640 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:25:38,533 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:25:38,533 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 17, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:25:38,535 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:25:38,537 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:25:38,538 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:25:38,539 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:26:44,435 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-20 22:26:45,415 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:26:53,733 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-20 22:26:54,963 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:29:07,033 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-20 22:29:08,442 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:29:10,855 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-20 22:29:12,299 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:30:17,818 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:30:17,819 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 19, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:30:17,820 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:30:17,821 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:30:17,824 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:30:17,825 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:30:19,951 ERROR common.utils Email delivery blocked: missing EMAIL_HOST_USER or EMAIL_HOST_PASSWORD
+2026-05-20 22:30:19,952 ERROR apps.accounts.services Email delivery failed for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\services.py", line 34, in send_verification_email
+    send_system_email(subject, message, [user.email])
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\common\utils.py", line 19, in send_system_email
+    raise ValueError("Missing SMTP credentials for sending email.")
+ValueError: Missing SMTP credentials for sending email.
+2026-05-20 22:30:19,953 ERROR apps.accounts.services OTP resend failed for 12officemail24@gmail.com
+2026-05-20 22:30:19,954 ERROR apps.accounts.views Resend OTP error for 12officemail24@gmail.com
+Traceback (most recent call last):
+  File "D:\website project\backend\apps\accounts\views.py", line 102, in post
+    if not AccountService.resend_otp(email):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "D:\website project\backend\apps\accounts\services.py", line 72, in resend_otp
+    raise RuntimeError("Failed to resend verification email")
+RuntimeError: Failed to resend verification email
+2026-05-20 22:30:19,959 ERROR django.request Internal Server Error: /api/auth/resend-otp/
+2026-05-20 22:30:19,962 ERROR django.server "POST /api/auth/resend-otp/ HTTP/1.1" 500 34
+2026-05-20 22:32:08,135 INFO django.utils.autoreload D:\website project\backend\apps\accounts\serializers.py changed, reloading.
+2026-05-20 22:32:12,798 INFO django.utils.autoreload Watching for file changes with StatReloader
+Exception in thread django-main-thread:
+Traceback (most recent call last):
+  File "C:\Users\DELL\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1082, in _bootstrap_inner
+    self._context.run(self.run)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\DELL\AppData\Local\Python\pythoncore-3.14-64\Lib\threading.py", line 1024, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\autoreload.py", line 64, in wrapper
+    fn(*args, **kwargs)
+    ~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\management\commands\runserver.py", line 134, in inner_run
+    self.check(**check_kwargs)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\management\base.py", line 496, in check
+    all_issues = checks.run_checks(
+        app_configs=app_configs,
+    ...<2 lines>...
+        databases=databases,
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\checks\registry.py", line 89, in run_checks
+    new_errors = check(app_configs=app_configs, databases=databases)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\checks\urls.py", line 16, in check_url_config
+    return check_resolver(resolver)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\checks\urls.py", line 26, in check_resolver
+    return check_method()
+  File "D:\website project\backend\.venv\Lib\site-packages\django\urls\resolvers.py", line 541, in check
+    for pattern in self.url_patterns:
+                   ^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\urls\resolvers.py", line 729, in url_patterns
+    patterns = getattr(self.urlconf_module, "urlpatterns", self.urlconf_module)
+                       ^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\utils\functional.py", line 47, in __get__
+    res = instance.__dict__[self.name] = self.func(instance)
+                                         ~~~~~~~~~^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\urls\resolvers.py", line 722, in urlconf_module
+    return import_module(self.urlconf_name)
+  File "C:\Users\DELL\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "D:\website project\backend\safety_platform\urls.py", line 8, in <module>
+    path("api/auth/", include("apps.accounts.urls")),
+                      ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\urls\conf.py", line 39, in include
+    urlconf_module = import_module(urlconf_module)
+  File "C:\Users\DELL\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1406, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1371, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1342, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 938, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "D:\website project\backend\apps\accounts\urls.py", line 3, in <module>
+    from .views import RegisterView, VerifyOTPView, LoginView, ResendOTPView, CurrentUserView, ThemeUpdateView
+ImportError: cannot import name 'VerifyOTPView' from 'apps.accounts.views' (D:\website project\backend\apps\accounts\views.py)
+2026-05-20 22:32:30,254 INFO django.utils.autoreload D:\website project\backend\apps\accounts\urls.py changed, reloading.
+2026-05-20 22:32:31,484 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:34:11,234 DEBUG apps.accounts.views Signup request data: {'name': 'muhammad ali', 'email': '12officemail24@gmail.com', 'phone': '03087069338'}
+2026-05-20 22:34:11,284 WARNING apps.accounts.views Signup validation failed: Email already exists | payload={'name': 'muhammad ali', 'email': '12officemail24@gmail.com', 'phone': '03087069338'}
+2026-05-20 22:34:11,288 WARNING django.request Bad Request: /api/auth/register/
+2026-05-20 22:34:11,289 WARNING django.server "POST /api/auth/register/ HTTP/1.1" 400 50
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+2026-05-20 22:34:17,715 INFO django.server "POST /api/auth/login/ HTTP/1.1" 200 663
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:365: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+2026-05-20 22:34:17,775 ERROR common.middleware Unhandled exception in request GET /api/alerts/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\generics.py", line 203, in get
+    return self.list(request, *args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\mixins.py", line 46, in list
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 809, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 728, in to_representation
+    self.child.to_representation(item) for item in iterable
+                                                   ^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 390, in __iter__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:34:17,778 ERROR common.middleware Unhandled exception in request GET /api/admin/analytics/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\admin_panel\views.py", line 10, in get
+    alert_summary = AnalyticsService.get_alert_summary()
+  File "D:\website project\backend\apps\admin_panel\services.py", line 16, in get_alert_summary
+    "total_alerts": Alert.objects.count(),
+                    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 610, in count
+    return self.query.get_count(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 656, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 638, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:34:17,799 ERROR django.request Internal Server Error: /api/alerts/
+2026-05-20 22:34:17,808 ERROR django.request Internal Server Error: /api/admin/analytics/
+2026-05-20 22:34:17,809 ERROR django.server "GET /api/alerts/ HTTP/1.1" 500 69
+2026-05-20 22:34:17,810 ERROR django.server "GET /api/admin/analytics/ HTTP/1.1" 500 69
+2026-05-20 22:34:17,821 ERROR common.middleware Unhandled exception in request GET /api/alerts/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\generics.py", line 203, in get
+    return self.list(request, *args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\mixins.py", line 46, in list
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 809, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 728, in to_representation
+    self.child.to_representation(item) for item in iterable
+                                                   ^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 390, in __iter__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:34:17,824 ERROR common.middleware Unhandled exception in request GET /api/admin/analytics/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\admin_panel\views.py", line 10, in get
+    alert_summary = AnalyticsService.get_alert_summary()
+  File "D:\website project\backend\apps\admin_panel\services.py", line 16, in get_alert_summary
+    "total_alerts": Alert.objects.count(),
+                    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 610, in count
+    return self.query.get_count(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 656, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 638, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:34:17,826 ERROR django.request Internal Server Error: /api/alerts/
+2026-05-20 22:34:17,831 ERROR django.request Internal Server Error: /api/admin/analytics/
+2026-05-20 22:34:17,831 ERROR django.server "GET /api/alerts/ HTTP/1.1" 500 69
+2026-05-20 22:34:17,832 ERROR django.server "GET /api/admin/analytics/ HTTP/1.1" 500 69
+2026-05-20 22:34:29,267 INFO django.server "PATCH /api/auth/theme/ HTTP/1.1" 200 16
+2026-05-20 22:34:34,732 INFO django.server "PATCH /api/auth/theme/ HTTP/1.1" 200 17
+2026-05-20 22:34:36,095 INFO django.server "PATCH /api/auth/theme/ HTTP/1.1" 200 16
+2026-05-20 22:34:42,773 INFO django.server "PATCH /api/auth/theme/ HTTP/1.1" 200 17
+2026-05-20 22:34:43,670 INFO django.server "PATCH /api/auth/theme/ HTTP/1.1" 200 16
+2026-05-20 22:35:04,246 ERROR common.middleware Unhandled exception in request POST /api/alerts/sos/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\alerts\views.py", line 24, in post
+    alert = AlertService.create_alert(
+        request.user,
+    ...<5 lines>...
+        },
+    )
+  File "D:\website project\backend\apps\alerts\services.py", line 12, in create_alert
+    alert = Alert.objects.create(user=user, **validated_data)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:35:04,254 ERROR django.request Internal Server Error: /api/alerts/sos/
+2026-05-20 22:35:04,255 ERROR django.server "POST /api/alerts/sos/ HTTP/1.1" 500 69
+2026-05-20 22:35:08,591 ERROR common.middleware Unhandled exception in request POST /api/alerts/sos/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\alerts\views.py", line 24, in post
+    alert = AlertService.create_alert(
+        request.user,
+    ...<5 lines>...
+        },
+    )
+  File "D:\website project\backend\apps\alerts\services.py", line 12, in create_alert
+    alert = Alert.objects.create(user=user, **validated_data)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:35:08,599 ERROR django.request Internal Server Error: /api/alerts/sos/
+2026-05-20 22:35:08,600 ERROR django.server "POST /api/alerts/sos/ HTTP/1.1" 500 69
+2026-05-20 22:35:36,394 ERROR common.middleware Unhandled exception in request POST /api/alerts/sos/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\alerts\views.py", line 24, in post
+    alert = AlertService.create_alert(
+        request.user,
+    ...<5 lines>...
+        },
+    )
+  File "D:\website project\backend\apps\alerts\services.py", line 12, in create_alert
+    alert = Alert.objects.create(user=user, **validated_data)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:35:36,399 ERROR django.request Internal Server Error: /api/alerts/sos/
+2026-05-20 22:35:36,401 ERROR django.server "POST /api/alerts/sos/ HTTP/1.1" 500 69
+2026-05-20 22:35:37,075 ERROR common.middleware Unhandled exception in request POST /api/alerts/sos/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\alerts\views.py", line 24, in post
+    alert = AlertService.create_alert(
+        request.user,
+    ...<5 lines>...
+        },
+    )
+  File "D:\website project\backend\apps\alerts\services.py", line 12, in create_alert
+    alert = Alert.objects.create(user=user, **validated_data)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:35:37,084 ERROR django.request Internal Server Error: /api/alerts/sos/
+2026-05-20 22:35:37,087 ERROR django.server "POST /api/alerts/sos/ HTTP/1.1" 500 69
+2026-05-20 22:38:54,178 INFO django.utils.autoreload D:\website project\backend\safety_platform\settings.py changed, reloading.
+2026-05-20 22:38:55,816 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:38:57,865 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 22:38:59,665 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:39:08,304 INFO django.utils.autoreload D:\website project\backend\apps\alerts\models.py changed, reloading.
+2026-05-20 22:39:09,795 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:39:25,933 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 22:39:27,153 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:49:55,283 INFO django.utils.autoreload D:\website project\backend\apps\alerts\serializers.py changed, reloading.
+2026-05-20 22:49:56,974 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:50:03,091 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 22:50:04,891 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:56:12,415 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 22:56:14,375 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:56:39,140 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 22:56:40,768 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:57:22,250 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 22:57:23,900 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 22:57:27,416 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 22:57:29,020 INFO django.utils.autoreload Watching for file changes with StatReloader
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:365: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+2026-05-20 22:59:14,228 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-20 22:59:14,243 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+2026-05-20 22:59:19,414 INFO django.server "POST /api/auth/login/ HTTP/1.1" 200 662
+2026-05-20 22:59:19,472 ERROR common.middleware Unhandled exception in request GET /api/alerts/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\generics.py", line 203, in get
+    return self.list(request, *args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\mixins.py", line 46, in list
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 809, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 728, in to_representation
+    self.child.to_representation(item) for item in iterable
+                                                   ^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 390, in __iter__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:59:19,473 ERROR common.middleware Unhandled exception in request GET /api/admin/analytics/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\admin_panel\views.py", line 10, in get
+    alert_summary = AnalyticsService.get_alert_summary()
+  File "D:\website project\backend\apps\admin_panel\services.py", line 16, in get_alert_summary
+    "total_alerts": Alert.objects.count(),
+                    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 610, in count
+    return self.query.get_count(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 656, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 638, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:59:19,493 ERROR django.request Internal Server Error: /api/alerts/
+2026-05-20 22:59:19,512 ERROR django.request Internal Server Error: /api/admin/analytics/
+2026-05-20 22:59:19,515 ERROR django.server "GET /api/alerts/ HTTP/1.1" 500 69
+2026-05-20 22:59:19,517 ERROR django.server "GET /api/admin/analytics/ HTTP/1.1" 500 69
+2026-05-20 22:59:19,541 ERROR common.middleware Unhandled exception in request GET /api/alerts/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\generics.py", line 203, in get
+    return self.list(request, *args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\mixins.py", line 46, in list
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 809, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 728, in to_representation
+    self.child.to_representation(item) for item in iterable
+                                                   ^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 390, in __iter__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:59:19,546 ERROR common.middleware Unhandled exception in request GET /api/admin/analytics/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\admin_panel\views.py", line 10, in get
+    alert_summary = AnalyticsService.get_alert_summary()
+  File "D:\website project\backend\apps\admin_panel\services.py", line 16, in get_alert_summary
+    "total_alerts": Alert.objects.count(),
+                    ~~~~~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 610, in count
+    return self.query.get_count(using=self.db)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 656, in get_count
+    return obj.get_aggregation(using, {"__count": Count("*")})["__count"]
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\query.py", line 638, in get_aggregation
+    result = compiler.execute_sql(SINGLE)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:59:19,554 ERROR django.request Internal Server Error: /api/alerts/
+2026-05-20 22:59:19,563 ERROR django.request Internal Server Error: /api/admin/analytics/
+2026-05-20 22:59:19,564 ERROR django.server "GET /api/alerts/ HTTP/1.1" 500 69
+2026-05-20 22:59:19,565 ERROR django.server "GET /api/admin/analytics/ HTTP/1.1" 500 69
+2026-05-20 22:59:29,599 ERROR common.middleware Unhandled exception in request POST /api/alerts/sos/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such table: alerts_alert
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\apps\alerts\views.py", line 24, in post
+    alert = AlertService.create_alert(
+        request.user,
+    ...<5 lines>...
+        },
+    )
+  File "D:\website project\backend\apps\alerts\services.py", line 18, in create_alert
+    alert = Alert.objects.create(user=user, **validated_data)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 669, in create
+    obj.save(force_insert=True, using=self.db)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 874, in save
+    self.save_base(
+    ~~~~~~~~~~~~~~^
+        using=using,
+        ^^^^^^^^^^^^
+    ...<2 lines>...
+        update_fields=update_fields,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 966, in save_base
+    updated = self._save_table(
+        raw,
+    ...<4 lines>...
+        update_fields,
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1169, in _save_table
+    results = self._do_insert(
+        cls._base_manager, using, insert_fields, returning_fields, raw
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\base.py", line 1220, in _do_insert
+    return manager._insert(
+           ~~~~~~~~~~~~~~~^
+        [self],
+        ^^^^^^^
+    ...<3 lines>...
+        raw=raw,
+        ^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 1918, in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1925, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such table: alerts_alert
+2026-05-20 22:59:29,618 ERROR django.request Internal Server Error: /api/alerts/sos/
+2026-05-20 22:59:29,620 ERROR django.server "POST /api/alerts/sos/ HTTP/1.1" 500 69
+2026-05-20 22:59:42,678 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-20 22:59:42,703 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-20 23:04:59,041 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:05:00,892 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:05:11,638 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:05:13,280 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:05:16,959 INFO django.utils.autoreload D:\website project\backend\apps\alerts\urls.py changed, reloading.
+2026-05-20 23:05:18,654 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:05:21,152 INFO django.utils.autoreload D:\website project\backend\apps\alerts\urls.py changed, reloading.
+2026-05-20 23:05:22,893 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:36:03,086 INFO django.utils.autoreload D:\website project\backend\safety_platform\settings.py changed, reloading.
+2026-05-20 23:36:05,720 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:36:13,112 INFO django.utils.autoreload D:\website project\backend\safety_platform\settings.py changed, reloading.
+2026-05-20 23:36:14,903 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:36:22,244 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:36:23,919 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:37:07,955 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:37:09,834 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:37:26,845 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:37:28,515 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:38:22,623 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:38:24,203 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:38:31,879 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:38:33,551 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:38:46,107 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:38:47,823 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:40:42,169 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:40:43,761 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:40:52,312 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:40:54,183 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:41:35,769 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:41:37,471 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:41:53,053 INFO django.utils.autoreload D:\website project\backend\apps\alerts\views.py changed, reloading.
+2026-05-20 23:41:54,743 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:46:27,530 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:46:29,155 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:46:40,272 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:46:42,056 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:51:02,520 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:51:04,597 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:51:16,839 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:51:18,699 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:51:24,223 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:51:25,923 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:51:28,399 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:51:29,977 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:51:40,858 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:51:42,506 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-20 23:55:27,960 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-20 23:55:29,547 INFO django.utils.autoreload Watching for file changes with StatReloader
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:365: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+2026-05-21 00:04:02,732 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-21 00:04:02,767 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+2026-05-21 00:04:08,165 INFO django.server "POST /api/auth/login/ HTTP/1.1" 200 662
+2026-05-21 00:04:08,279 INFO django.server "GET /api/alerts/ HTTP/1.1" 200 1551
+2026-05-21 00:04:08,306 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 162
+2026-05-21 00:04:08,327 INFO django.server "GET /api/alerts/ HTTP/1.1" 200 1551
+2026-05-21 00:04:08,361 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 162
+2026-05-21 00:04:21,218 WARNING apps.alerts.services SMTP credentials are not configured; email will not be sent.
+2026-05-21 00:04:21,250 INFO django.server "POST /api/alerts/sos/ HTTP/1.1" 201 502
+2026-05-21 00:04:32,925 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-21 00:04:32,964 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-21 00:05:00,733 INFO django.server "POST /api/auth/login/ HTTP/1.1" 200 662
+2026-05-21 00:05:00,817 INFO django.server "GET /api/alerts/ HTTP/1.1" 200 1169
+2026-05-21 00:05:00,820 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 162
+2026-05-21 00:05:00,849 INFO django.server "GET /api/alerts/ HTTP/1.1" 200 1169
+2026-05-21 00:05:00,868 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 162
+2026-05-21 00:05:13,799 WARNING apps.alerts.services SMTP credentials are not configured; email will not be sent.
+2026-05-21 00:05:13,876 INFO django.server "POST /api/alerts/sos/ HTTP/1.1" 201 502
+2026-05-21 00:07:24,501 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-21 00:07:27,974 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-21 00:07:32,077 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-21 00:07:34,139 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-21 00:07:39,424 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-21 00:07:41,458 INFO django.utils.autoreload Watching for file changes with StatReloader
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:365: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+2026-05-21 00:15:16,888 WARNING apps.alerts.services SMTP credentials are not configured; email will not be sent.
+2026-05-21 00:15:16,989 INFO django.server "POST /api/alerts/sos/ HTTP/1.1" 201 583
+2026-05-21 00:15:23,506 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-21 00:15:25,237 INFO django.utils.autoreload Watching for file changes with StatReloader
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:365: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+2026-05-21 00:15:53,952 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-21 00:15:53,971 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-21 00:16:00,288 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-21 00:16:00,325 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+2026-05-21 00:16:06,248 INFO django.server "POST /api/auth/login/ HTTP/1.1" 200 662
+2026-05-21 00:16:06,347 INFO django.server "GET /api/alerts/ HTTP/1.1" 200 2330
+2026-05-21 00:16:06,366 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 164
+2026-05-21 00:16:06,382 INFO django.server "GET /api/alerts/ HTTP/1.1" 200 2330
+2026-05-21 00:16:06,405 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 164
+2026-05-21 00:16:31,089 WARNING apps.alerts.services SMTP credentials are not configured; email will not be sent.
+2026-05-21 00:16:31,118 INFO django.server "POST /api/alerts/sos/ HTTP/1.1" 201 581
+2026-05-21 00:16:38,113 WARNING apps.alerts.services SMTP credentials are not configured; email will not be sent.
+2026-05-21 00:16:38,149 INFO django.server "POST /api/alerts/sos/ HTTP/1.1" 201 583
+2026-05-21 00:18:34,890 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-21 00:18:36,508 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-21 00:19:10,576 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-21 00:19:12,390 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-21 00:30:52,653 INFO django.utils.autoreload D:\website project\backend\safety_platform\settings.py changed, reloading.
+2026-05-21 00:30:55,759 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-21 00:31:18,888 INFO django.utils.autoreload D:\website project\backend\apps\alerts\serializers.py changed, reloading.
+2026-05-21 00:31:22,340 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-21 00:31:34,546 INFO django.utils.autoreload D:\website project\backend\apps\alerts\services.py changed, reloading.
+2026-05-21 00:31:36,581 INFO django.utils.autoreload Watching for file changes with StatReloader
+2026-05-21 00:31:55,286 INFO django.utils.autoreload D:\website project\backend\common\utils.py changed, reloading.
+2026-05-21 00:31:57,233 INFO django.utils.autoreload Watching for file changes with StatReloader
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:365: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  decoded = self.decode_complete(
+2026-05-21 00:34:14,070 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+2026-05-21 00:34:14,102 INFO django.server "GET /api/auth/me/ HTTP/1.1" 200 165
+D:\website project\backend\.venv\Lib\site-packages\jwt\api_jwt.py:147: InsecureKeyLengthWarning: The HMAC key is 24 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+2026-05-21 00:34:19,344 INFO django.server "POST /api/auth/login/ HTTP/1.1" 200 662
+2026-05-21 00:34:19,403 ERROR common.middleware Unhandled exception in request GET /api/alerts/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: alerts_alert.latitude
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\generics.py", line 203, in get
+    return self.list(request, *args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\mixins.py", line 46, in list
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 809, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 728, in to_representation
+    self.child.to_representation(item) for item in iterable
+                                                   ^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 390, in __iter__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: alerts_alert.latitude
+2026-05-21 00:34:19,414 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 164
+2026-05-21 00:34:19,462 INFO django.server "GET /api/admin/analytics/ HTTP/1.1" 200 164
+2026-05-21 00:34:19,464 ERROR django.request Internal Server Error: /api/alerts/
+2026-05-21 00:34:19,470 ERROR django.server "GET /api/alerts/ HTTP/1.1" 500 69
+2026-05-21 00:34:19,487 ERROR common.middleware Unhandled exception in request GET /api/alerts/
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+sqlite3.OperationalError: no such column: alerts_alert.latitude
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\website project\backend\.venv\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\views\generic\base.py", line 106, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\generics.py", line 203, in get
+    return self.list(request, *args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\mixins.py", line 46, in list
+    return Response(serializer.data)
+                    ^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 809, in data
+    ret = super().data
+          ^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 251, in data
+    self._data = self.to_representation(self.instance)
+                 ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\rest_framework\serializers.py", line 728, in to_representation
+    self.child.to_representation(item) for item in iterable
+                                                   ^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 390, in __iter__
+    self._fetch_all()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 2000, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\query.py", line 95, in __iter__
+    results = compiler.execute_sql(
+        chunked_fetch=self.chunked_fetch, chunk_size=self.chunk_size
+    )
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\models\sql\compiler.py", line 1624, in execute_sql
+    cursor.execute(sql, params)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        sql, params, many=False, executor=self._execute
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\utils.py", line 94, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "D:\website project\backend\.venv\Lib\site-packages\django\db\backends\sqlite3\base.py", line 359, in execute
+    return super().execute(query, params)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+django.db.utils.OperationalError: no such column: alerts_alert.latitude
+2026-05-21 00:34:19,497 ERROR django.request Internal Server Error: /api/alerts/
+2026-05-21 00:34:19,498 ERROR django.server "GET /api/alerts/ HTTP/1.1" 500 69
+2026-05-21 00:34:32,378 ERROR django.request Internal Server Error: /api/alerts/sos/
+2026-05-21 00:34:32,381 ERROR django.server "POST /api/alerts/sos/ HTTP/1.1" 500 60
+2026-05-21 00:34:37,991 INFO django.server "GET /api/contacts/ HTTP/1.1" 200 157
+2026-05-21 00:34:38,043 INFO django.server "GET /api/contacts/ HTTP/1.1" 200 157
+2026-05-21 00:34:53,593 ERROR django.request Internal Server Error: /api/alerts/sos/
+2026-05-21 00:34:53,597 ERROR django.server "POST /api/alerts/sos/ HTTP/1.1" 500 60

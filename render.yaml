@@ -1,0 +1,24 @@
+services:
+  - type: web
+    name: women-safety-backend
+    env: python
+    region: oregon
+    plan: starter
+    branch: main
+    root: backend
+    buildCommand: bash ../build.sh
+    startCommand: daphne -b 0.0.0.0 -p $PORT safety_platform.asgi:application
+    healthCheckPath: /api/health/
+    envVars:
+      - key: DJANGO_SETTINGS_MODULE
+        value: safety_platform.settings
+      - key: DJANGO_DEBUG
+        value: "False"
+      - key: PYTHONUNBUFFERED
+        value: "1"
+
+databases:
+  - name: women-safety-db
+    engine: postgresql
+    plan: starter
+    region: oregon
